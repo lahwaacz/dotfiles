@@ -27,6 +27,7 @@ vim.lsp.enable("yamlls")
 vim.lsp.enable("ansiblels")
 
 vim.lsp.enable("typos_lsp")
+vim.lsp.enable("rumdl")
 --vim.lsp.enable("vale_ls")
 vim.lsp.config("vale_ls", {
     settings = {
@@ -51,24 +52,6 @@ vim.api.nvim_create_autocmd(
         end
     }
 )
-
--- configure efmls for markdownlint-cli2
--- based on https://github.com/mattn/efm-langserver?tab=readme-ov-file#configuration-for-neovim-builtin-lsp-with-nvim-lspconfig
-vim.lsp.enable("efm")
-vim.lsp.config("efm", {
-    settings = {
-        root_markers = {".git/"},
-        languages = {
-            markdown = {
-                {
-                    lintCommand = "markdownlint-cli2 -",
-                    lintStdin = true,
-                    lintFormats = { '%f:%l:%c %m', '%f:%l %m', '%f: %l: %m' },
-                }
-            }
-        }
-    }
-})
 
 -- configure gitlab-ci-ls
 -- https://github.com/alesbrelih/gitlab-ci-ls#integration-with-neovim
