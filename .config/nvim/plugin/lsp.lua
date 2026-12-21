@@ -24,7 +24,7 @@ vim.lsp.enable("cssls")
 vim.lsp.enable("html")
 vim.lsp.enable("jsonls")
 vim.lsp.enable("yamlls")
-vim.lsp.enable("ansiblels")
+--vim.lsp.enable("ansiblels")
 
 vim.lsp.enable("typos_lsp")
 vim.lsp.enable("rumdl")
